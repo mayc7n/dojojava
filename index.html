@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dojo Java — lógica de programação da faixa branca à preta</title>
+  <meta name="description" content="Aprenda lógica de programação em Java como num dojo: aula do mestre, drills, revisão espaçada e exame de faixa.">
+  <meta name="theme-color" content="#2f6df6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect x=%222%22 y=%2214%22 width=%2236%22 height=%2212%22 rx=%224%22 fill=%22%232a2a2e%22/%3E%3Crect x=%2224%22 y=%2214%22 width=%229%22 height=%2212%22 fill=%22%23e5484d%22/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="lateral" aria-label="Navegação">
+    <div class="logo" aria-label="Dojo Java"><span class="logo-faixa" aria-hidden="true"></span>dojo<b>java</b></div>
+    <nav id="mapa"></nav>
+    <button class="link-fraco" id="zerar" type="button">Recomeçar do zero</button>
+  </aside>
+
+  <div class="principal">
+    <header class="hud" aria-live="polite">
+      <span class="hud-item hud-faixa" title="Sua graduação"><span id="faixa-topo"></span><b id="faixa-nome">0º grau</b><span id="faixa-prox" class="sr-only">Faixa branca</span></span>
+      <span class="hud-item hud-dias" title="Dias seguidos de treino">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 2c.6 3.6 5.5 5.6 5.5 11.3A6 6 0 0 1 6 13.3c0-2.8 1.6-4.7 2.8-6.3.2 2 1.1 3.1 2.2 3.3-.4-3.2.1-6 1.5-8.3z" fill="currentColor"/></svg>
+        <b id="dias">0</b><span id="dias-rotulo" class="sr-only">dias seguidos</span>
+      </span>
+      <span class="hud-item hud-pontos" title="Pontos de treino">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2L4.5 13.5h6.5L10 22l9.5-12H13z" fill="currentColor"/></svg>
+        <b id="pontos">0</b><span class="sr-only">pontos</span>
+      </span>
+      <span class="hud-item hud-sequencia" title="Drills seguidos sem errar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z" fill="currentColor"/></svg>
+        <b id="sequencia">0</b><span class="sr-only">drills seguidos sem errar</span>
+      </span>
+      <button class="hud-som" id="som" type="button" aria-pressed="true" aria-label="Desligar som">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="onda" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+    <main id="palco" tabindex="-1"></main>
+  </div>
+
+  <div id="toasts" aria-live="polite"></div>
+  <canvas id="festa" aria-hidden="true"></canvas>
+
+  <script src="exercicios.js"></script>
+  <script src="dicas.js"></script>
+  <script src="aulas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
